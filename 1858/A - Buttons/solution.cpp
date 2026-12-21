@@ -1,31 +1,33 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
  
-int main(){
+int main() {
     int t;
-    cin>>t;
-    
+    cin >> t;
+ 
     while(t--) {
-        int a; 
-        int b; 
-        int c; 
-        cin>>a>>b>>c; 
-        
-        if(b==a){
-            if(c%2==0){
-            cout<<"Second"<<endl;}
-            else{
-                cout<<"First"<<endl;
+        int a, b, c;
+        cin >> a >> b >> c;
+ 
+        if(a > b) {
+            cout << "First
+";
+        }
+        else if(b > a) {
+            cout << "Second
+";
+        }
+        else {
+            if(c % 2 != 0) {
+                cout << "First
+";
+            }
+            else {
+                cout << "Second
+";
             }
         }
-        else if(a>b){
-            cout<<"First"<<endl;
-        }
-        else if(b>a ){
-            cout<<"Second"<<endl;
-        }
-        
     }
-    
-    return 0; 
+ 
+    return 0;
 }
